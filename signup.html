@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>반려견 등록 - 도그케어</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1 class="logo"><a href="index.html">🐾 DogCare</a></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">홈</a></li>
+                    <li><a href="intro.html">소개</a></li>
+                    <li><a href="signup.html" class="active">반려견 등록 (회원가입)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h2 class="form-title">반려견 및 견주 등록</h2>
+            <p class="form-subtitle">서비스 이용을 위해 아래 정보를 정확히 입력해 주세요.</p>
+
+            <form action="#" method="post" class="register-form">
+                
+                <fieldset>
+                    <legend>1. 견주(회원) 정보</legend>
+                    <div class="form-group">
+                        <label for="userId">아이디</label>
+                        <input type="text" id="userId" name="userId" placeholder="아이디를 입력하세요" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="userPw">비밀번호</label>
+                        <input type="password" id="userPw" name="userPw" placeholder="비밀번호를 입력하세요" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="userName">이름</label>
+                        <input type="text" id="userName" name="userName" placeholder="실명을 입력하세요" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="userPhone">연락처</label>
+                        <input type="tel" id="userPhone" name="userPhone" placeholder="010-0000-0000" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. 반려견 정보</legend>
+                    <div class="form-group">
+                        <label for="dogName">반려견 이름</label>
+                        <input type="text" id="dogName" name="dogName" placeholder="이름을 입력하세요" required>
+                    </div>
+                    <div class="form-group">
+                        <label>성별</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="dogGender" value="male" checked> 남아</label>
+                            <label><input type="radio" name="dogGender" value="female"> 여아</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="dogBreed">견종</label>
+                        <select id="dogBreed" name="dogBreed" required>
+                            <option value="">선택해 주세요</option>
+                            <option value="maltese">말티즈</option>
+                            <option value="poodle">푸들</option>
+                            <option value="pomeranian">포메라니안</option>
+                            <option value="retriever">리트리버</option>
+                            <option value="etc">기타(혼종)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="dogBirth">생년월일</label>
+                        <input type="date" id="dogBirth" name="dogBirth" required>
+                    </div>
+                </fieldset>
+
+                <div class="form-submit">
+                    <button type="submit" class="btn-submit">등록 완료하기</button>
+                    <button type="reset" class="btn-reset">다시 작성</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 DogCare 서비스. All Rights Reserved.</p>
+            <p class="student-info">컴퓨터소프트웨어공학과 | 학번: 20263506 | 성명: 이서준</p>
+        </div>
+    </footer>
+
+</body>
+</html>
